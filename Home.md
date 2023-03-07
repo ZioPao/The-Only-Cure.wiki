@@ -1,1 +1,1 @@
-Welcome to the Just-Cut-It-Out wiki!
+Welcome to the TOC Wiki
