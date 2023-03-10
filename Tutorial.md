@@ -13,7 +13,7 @@ You can find some magazines in hospitals, doctor's offices, and similar places, 
 * Real Surgeon Kit
 
 When you've finally learned how to make a Surgeon Kit and have crafted it, then you can start to operate:
-1. Go to the Health Panel and click on The Only Cure Button => <img src="https://raw.githubusercontent.com/ZioPao/The-Only-Cure/release/mod%20page/wiki/TOC%20Button.png" data-canonical-src="https://raw.githubusercontent.com/ZioPao/The-Only-Cure/release/mod%20page/wiki/TOC%20Button.png" width="114" height="45" />
+1. Go to the Health Panel and click on The Only Cure Button => <img src="https://github.com/ZioPao/The-Only-Cure-Page/blob/master/wiki/TOC%20Button.png" data-canonical-src="https://github.com/ZioPao/The-Only-Cure-Page/blob/master/wiki/TOC%20Button.png" width="114" height="45" />
 2. Select the amputated limb
 3. Click on the "Operate" button
 4. Now... wait for it to heal. It'll take a while even after this
