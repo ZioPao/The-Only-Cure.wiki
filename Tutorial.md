@@ -2,7 +2,7 @@
 If you've been bitten, there's only one thing you can do: cut your losses and cut off the infected limb.
 
 1. Get a Saw or a Garden Saw
-2. Go to the Health Panel and click on The Only Cure Button => <img src="https://raw.githubusercontent.com/ZioPao/The-Only-Cure/release/mod%20page/wiki/TOC%20Button.png" data-canonical-src="https://raw.githubusercontent.com/ZioPao/The-Only-Cure/release/mod%20page/wiki/TOC%20Button.png" width="114" height="45" />
+2. Go to the Health Panel and click on The Only Cure Button => <img src="https://github.com/ZioPao/The-Only-Cure-Page/blob/master/wiki/TOC%20Button.png" data-canonical-src="https://github.com/ZioPao/The-Only-Cure-Page/blob/master/wiki/TOC%20Button.png" width="114" height="45" />
 3. Select the bitten\lacerated\scratched\whatever part and press "Cut". If you have bandages in your inventory, sterilized or not, you'll make the process a bit easier by automatically bandaging your limb after the deed is done.
 
 # Operation
