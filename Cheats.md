@@ -1,1 +1,2 @@
-asd
+# Reset Everything
+Only accessible by an admin when right clicking on a player, this option will reset everything TOC related. This means that every limb that has been amputated will grow back and your player will return totally normal (and with two functioning hands).
