@@ -1,3 +1,4 @@
+THIS IS FOR V2 WHICH IS STILL UNRELASED
 # Amputation
 If you've been bitten, there's only one thing you can do: cut your losses and cut off the infected limb.
 
